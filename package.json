@@ -1,0 +1,24 @@
+{
+  "name": "playwright-test-suite",
+  "version": "1.0.0",
+  "description": "Playwright test automation suite for demo app",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test --headed",
+    "test:headed": "npx playwright test --headed",
+    "report": "npx playwright show-report",
+    "codegen": "npx playwright codegen"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  },
+  "config": {
+    "baseUrl": "https://animated-gingersnap-8cf7f2.netlify.app/",
+    "testUser": {
+      "username": "admin",
+      "password": "password123"
+    }
+  },
+  "author": "",
+  "license": "ISC"
+}
